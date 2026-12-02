@@ -1,0 +1,38 @@
+name: Daily AI News Radar Auto-Update
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run CreatorAIRadar AI News Bot
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node scripts/fetch-ai-news.mjs
+
+      - name: Commit & Push updated AI news
+        run: |
+          git config user.name "CreatorAIRadar Bot"
+          git config user.email "bot@creatorairadar.com"
+          git add data/news.json data/news-fallback.js data/social-drafts.md
+          if git diff --staged --quiet; then
+            echo "No new updates today."
+          else
+            git commit -m "chore(radar): daily AI creator news update"
+            git push
+          fi
