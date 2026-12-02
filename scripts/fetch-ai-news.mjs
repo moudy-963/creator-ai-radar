@@ -1,4 +1,20 @@
 #!/usr/bin/env node
+/**
+ * CreatorAIRadar.com - Automated AI News & Social Drafts Bot (Zero-Dependency Node.js)
+ *
+ * What it does:
+ * 1. Fetches live RSS feeds from top AI & Tech sources.
+ * 2. Filters for AI creator, video, voice, YouTube, and editing news.
+ * 3. If GEMINI_API_KEY is set, uses Gemini to rewrite each item into a crisp
+ *    3-bullet "Why it matters for creators" summary + generates ready-to-post X (Twitter) drafts.
+ * 4. Saves output to data/news.json, data/news-fallback.js, and data/social-drafts.md.
+ *
+ * Usage:
+ *   node scripts/fetch-ai-news.mjs
+ *   (Optional with AI rewriting):
+ *   $env:GEMINI_API_KEY="your_key_here"; node scripts/fetch-ai-news.mjs
+ */
+
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -111,7 +127,7 @@ Input items:
 ${JSON.stringify(items, null, 2)}`;
 
   const res = await fetch(
-    `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${encodeURIComponent(apiKey)}`,
+    `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(apiKey)}`,
     {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -159,7 +175,10 @@ async function main() {
     process.exit(1);
   }
 
-  const topItems = collected.sort((a, b) => b.score - a.score).slice(0, 6);
+  const topItems = collected
+    .sort((a, b) => b.score - a.score)
+    .slice(0, 6);
+
   const apiKey = process.env.GEMINI_API_KEY;
   let finalNews;
 
