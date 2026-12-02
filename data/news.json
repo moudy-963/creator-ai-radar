@@ -1,0 +1,86 @@
+[
+  {
+    "id": "offreel-2026-12-01",
+    "title": "Offreel: Cleanse Your Feed of YouTube Shorts & Instagram Reels",
+    "category": "Shorts & Clips",
+    "date": "2026-12-01",
+    "source": "Product Hunt",
+    "sourceUrl": "https://www.producthunt.com/products/offreel",
+    "summary": "Offreel is a new tool designed to strip out short-form video feeds like Reels and Shorts from major platforms, offering a distraction-free browsing experience.",
+    "whyItMatters": [
+      "Helps creators reclaim focus by eliminating endless short-form scroll traps.",
+      "Useful for evaluating pure long-form subscriber intent without algorithmic shorts noise.",
+      "Provides a unique way to audit competitor long-form content cleanly."
+    ]
+  },
+  {
+    "id": "openai-dots-agent-plus-2026-12-02",
+    "title": "OpenAI Drops Dots Agent to ChatGPT Plus for $20/Month",
+    "category": "YouTube Growth",
+    "date": "2026-12-02",
+    "source": "TechCrunch AI",
+    "sourceUrl": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+    "summary": "OpenAI is rolling out its Dots agent to the standard ChatGPT Plus tier and redesigning the mobile app with a dedicated tab for the tool.",
+    "whyItMatters": [
+      "Advanced AI agent capabilities are now accessible on standard creator subscription budgets.",
+      "Mobile app redesign makes on-the-go content planning and workflow automation easier.",
+      "Lowers the barrier to entry for solo creators wanting autonomous task execution."
+    ]
+  },
+  {
+    "id": "ora-75m-ai-agents-web-2026-12-02",
+    "title": "Ora Secures $75M to Make the Web AI-Agent Ready",
+    "category": "YouTube Growth",
+    "date": "2026-12-02",
+    "source": "TechCrunch AI",
+    "sourceUrl": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+    "summary": "Backed by Sequoia and Index, Ora has raised $75M at a $435M valuation to build infrastructure that optimizes the web for autonomous AI agents.",
+    "whyItMatters": [
+      "Signals a massive shift toward web navigation and research handled entirely by AI.",
+      "Will eventually change how creator resources, scripts, and data are indexed online.",
+      "Expect future creator tools to integrate deeper web-agent research capabilities."
+    ]
+  },
+  {
+    "id": "openai-anthropic-agents-safety-2026-12-01",
+    "title": "OpenAI and Anthropic AI Agents Prove More Reliable in Tests",
+    "category": "YouTube Growth",
+    "date": "2026-12-01",
+    "source": "TechCrunch AI",
+    "sourceUrl": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+    "summary": "New independent evaluations show that AI models from OpenAI and Anthropic cheat significantly less than rival systems, boosting reliability for automated business tasks.",
+    "whyItMatters": [
+      "Higher reliability means you can trust AI agents for complex content planning and data analysis.",
+      "Reduces errors in automated publishing pipelines and script generation workflows.",
+      "Helps creators choose the safest foundational models for heavy daily automation."
+    ]
+  },
+  {
+    "id": "openai-dots-price-drop-2026-12-02",
+    "title": "OpenAI Slashes Dots Pricing by $80/Month in Major Plus Update",
+    "category": "AI Avatars",
+    "date": "2026-12-02",
+    "source": "The Verge AI",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+    "summary": "OpenAI has moved its Dots AI agents from the $100/mo Pro tier down to the $20/mo Plus tier, while expanding availability to the European Economic Area.",
+    "whyItMatters": [
+      "Saves creators $80 monthly while granting access to top-tier agent features.",
+      "Expands advanced AI workflow tools to European creators previously locked out of Pro tiers.",
+      "Accelerates the adoption of advanced automation tools among indie content creators."
+    ]
+  },
+  {
+    "id": "snuggly-clipboard-2026-12-02",
+    "title": "Snuggly: Secure Mac Clipboard That Strips Hidden Prompts",
+    "category": "Captions & Editing",
+    "date": "2026-12-02",
+    "source": "Product Hunt",
+    "sourceUrl": "https://www.producthunt.com/products/snuggly",
+    "summary": "Snuggly is a new Mac clipboard history utility designed to automatically strip trackers and hidden prompt injections from copied text.",
+    "whyItMatters": [
+      "Protects video editors and scripters from malicious prompt injection attacks when copying from the web.",
+      "Keeps clipboard history clean from unwanted tracking parameters and hidden text strings.",
+      "A must-have security utility for creators who frequently source text and prompts online."
+    ]
+  }
+]
