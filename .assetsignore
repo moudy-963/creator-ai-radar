@@ -1,0 +1,6 @@
+scripts/
+.github/
+README.md
+wrangler.jsonc
+.assetsignore
+data/social-drafts.md
