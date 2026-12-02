@@ -1,189 +1,20 @@
-// CreatorAIRadar.com - Curated AI Creator Tools Database
-// Replace each tool's `affiliateUrl` with your own PartnerStack / Impact / Rewardful link.
-
 export const TOOLS = [
-  {
-    id: "elevenlabs",
-    name: "ElevenLabs",
-    tagline: "Ultra-realistic AI voiceovers, voice cloning & 29-language video dubbing",
-    category: "Voice & Dubbing",
-    pricingType: "Freemium",
-    priceLabel: "Free / from $5/mo",
-    priceValue: 5,
-    rating: 4.9,
-    popularity: 99,
-    featured: true,
-    badge: "Editor's Choice",
-    accent: "#6366F1",
-    initials: "XI",
-    affiliateUrl: "https://elevenlabs.io/?ref=creatorairadar",
-    commissionNote: "~22% recurring (12 mo)",
-    bestFor: "YouTubers, faceless channels, podcasters & global dubbing",
-    pros: [
-      "Most natural human-like inflection and emotional range on the market",
-      "One-click Video Dubbing translates your YouTube videos into 29+ languages",
-      "Built-in AI sound effects generator for B-roll and shorts"
-    ],
-    cons: [
-      "Character credits can burn fast on long-form documentaries",
-      "Commercial license requires at least the Starter ($5/mo) tier"
-    ],
-    alternatives: ["Murf AI", "Descript"]
-  },
-  {
-    id: "heygen",
-    name: "HeyGen",
-    tagline: "Create studio-quality AI avatar videos & lip-synced translations in minutes",
-    category: "AI Avatars",
-    pricingType: "Freemium",
-    priceLabel: "Free / from $29/mo",
-    priceValue: 29,
-    rating: 4.9,
-    popularity: 97,
-    featured: true,
-    badge: "Most Popular",
-    accent: "#8B5CF6",
-    initials: "HG",
-    affiliateUrl: "https://www.heygen.com/?ref=creatorairadar",
-    commissionNote: "~20% recurring",
-    bestFor: "Course creators, UGC marketers, agencies & talking-head channels",
-    pros: [
-      "Uncannily realistic Digital Twin avatars trained from a 2-minute clip",
-      "Industry-leading video translation with automatic lip-sync",
-      "Zero camera, lighting, or studio setup required"
-    ],
-    cons: [
-      "Higher monthly starting price than basic editors",
-      "Fastest rendering requires Creator or Team plan"
-    ],
-    alternatives: ["Synthesia", "InVideo AI"]
-  },
-  {
-    id: "opusclip",
-    name: "OpusClip",
-    tagline: "Turn 1 long YouTube video into 10 viral Shorts, Reels & TikToks automatically",
-    category: "Shorts & Clips",
-    pricingType: "Freemium",
-    priceLabel: "Free / from $15/mo",
-    priceValue: 15,
-    rating: 4.8,
-    popularity: 96,
-    featured: true,
-    badge: "Best ROI",
-    accent: "#10B981",
-    initials: "OC",
-    affiliateUrl: "https://www.opus.pro/?ref=creatorairadar",
-    commissionNote: "~25% recurring",
-    bestFor: "Podcasters, streamers & YouTubers repurposing long videos",
-    pros: [
-      "AI Virality Score ranks your highest-retention clips automatically",
-      "Auto face-tracking keeps speakers centered in 9:16 vertical format",
-      "Adds animated captions and AI B-roll in one click"
-    ],
-    cons: [
-      "Works best on dialogue-heavy content (podcasts, interviews, commentary)",
-      "Free tier adds watermark and limits processing minutes"
-    ],
-    alternatives: ["Submagic", "CapCut AI"]
-  },
-  {
-    id: "submagic",
-    name: "Submagic",
-    tagline: "Hormozi-style dynamic captions, zoom cuts & AI B-roll for short-form video",
-    category: "Captions & Editing",
-    pricingType: "Paid",
-    priceLabel: "From $14/mo",
-    priceValue: 14,
-    rating: 4.8,
-    popularity: 91,
-    featured: false,
-    badge: "Trending",
-    accent: "#F59E0B",
-    initials: "SM",
-    affiliateUrl: "https://www.submagic.co/?ref=creatorairadar",
-    commissionNote: "~30% recurring",
-    bestFor: "TikTokers, Instagram Reels creators & short-form agencies",
-    pros: [
-      "Instant viral caption templates used by top creators",
-      "Auto-inserts relevant emojis, sound effects, and B-roll transitions",
-      "Supports 48+ languages with high transcription accuracy"
-    ],
-    cons: [
-      "Focused strictly on short-form videos under 5 minutes",
-      "No permanent free tier beyond initial test exports"
-    ],
-    alternatives: ["OpusClip", "CapCut AI"]
-  },
-  {
-    id: "invideo-ai",
-    name: "InVideo AI",
-    tagline: "Generate full YouTube videos from a single text prompt — script, voice & clips",
-    category: "Video Generation",
-    pricingType: "Freemium",
-    priceLabel: "Free / from $25/mo",
-    priceValue: 25,
-    rating: 4.7,
-    popularity: 92,
-    featured: false,
-    badge: "Faceless Pick",
-    accent: "#3B82F6",
-    initials: "IV",
-    affiliateUrl: "https://invideo.io/?ref=creatorairadar",
-    commissionNote: "~25–50% commission",
-    bestFor: "Faceless YouTube automation channels & rapid explainer videos",
-    pros: [
-      "Type a single prompt and get script, voiceover, music, and stock footage",
-      "Edit the entire video using simple text commands ('make intro faster')",
-      "Huge licensed stock media library included"
-    ],
-    cons: [
-      "Free plan exports include visible watermarks",
-      "Generative AI clip minutes are capped per month"
-    ],
-    alternatives: ["Runway", "Kling AI"]
-  },
-  {
-    id: "descript",
-    name: "Descript",
-    tagline: "Edit video and podcasts as easily as editing a Google Doc, plus Studio Sound",
-    category: "Captions & Editing",
-    pricingType: "Freemium",
-    priceLabel: "Free / from $16/mo",
-    priceValue: 16,
-    rating: 4.8,
-    popularity: 89,
-    featured: false,
-    badge: "Podcaster Pick",
-    accent: "#06B6D4",
-    initials: "DS",
-    affiliateUrl: "https://www.descript.com/?ref=creatorairadar",
-    commissionNote: "~15–20% recurring",
-    bestFor: "Podcasters, educators & solo YouTubers who hate complex timelines",
-    pros: [
-      "Delete 'ums', 'ahs', and awkward silences in one click",
-      "Studio Sound turns cheap mic recordings into broadcast audio",
-      "Eye Contact AI fixes your gaze when reading off a script"
-    ],
-    cons: [
-      "Less suited for heavy VFX or multi-layer cinematic color grading",
-      "Desktop app performs better than the web version on large files"
-    ],
-    alternatives: ["CapCut AI", "Submagic"]
-  },
-  {
-    id: "vidiq",
-    name: "vidIQ",
-    tagline: "AI YouTube coach for viral titles, keyword scores, thumbnails & daily ideas",
-    category: "YouTube Growth",
-    pricingType: "Freemium",
-    priceLabel: "Free / from $16.50/mo",
-    priceValue: 16.5,
-    rating: 4.7,
-    popularity: 93,
-    featured: false,
-    badge: "Must-Have SEO",
-    accent: "#2563EB",
-    initials: "VQ",
-    affiliateUrl: "https://vidiq.com/?ref=creatorairadar",
-    commissionNote: "~15–25% recurring",
-    bestFor: "
+  { id: "elevenlabs", name: "ElevenLabs", tagline: "Ultra-realistic AI voiceovers, voice cloning & 29-language video dubbing", category: "Voice & Dubbing", pricingType: "Freemium", priceLabel: "Free / from $5/mo", priceValue: 5, rating: 4.9, popularity: 99, featured: true, badge: "Editor's Choice", accent: "#6366F1", initials: "XI", affiliateUrl: "https://elevenlabs.io/?ref=creatorairadar", bestFor: "YouTubers, faceless channels, podcasters & global dubbing", pros: ["Most natural human-like emotion & voice cloning", "One-click 29-language Video Dubbing", "Built-in AI sound effects generator"], cons: ["Credits burn fast on long documentaries", "Commercial rights require Starter ($5/mo)"], alternatives: ["Murf AI", "Descript"] },
+  { id: "heygen", name: "HeyGen", tagline: "Studio-quality AI avatar videos & lip-synced translations in minutes", category: "AI Avatars", pricingType: "Freemium", priceLabel: "Free / from $29/mo", priceValue: 29, rating: 4.9, popularity: 97, featured: true, badge: "Most Popular", accent: "#8B5CF6", initials: "HG", affiliateUrl: "https://www.heygen.com/?ref=creatorairadar", bestFor: "Course creators, UGC marketers, agencies & talking-head channels", pros: ["Realistic Digital Twin avatars from a 2-min clip", "Industry-leading lip-synced video translation", "Zero camera or studio setup needed"], cons: ["Higher monthly starting price", "Fast rendering needs Creator/Team tier"], alternatives: ["Synthesia", "InVideo AI"] },
+  { id: "opusclip", name: "OpusClip", tagline: "Turn 1 long YouTube video into 10 viral Shorts, Reels & TikToks automatically", category: "Shorts & Clips", pricingType: "Freemium", priceLabel: "Free / from $15/mo", priceValue: 15, rating: 4.8, popularity: 96, featured: true, badge: "Best ROI", accent: "#10B981", initials: "OC", affiliateUrl: "https://www.opus.pro/?ref=creatorairadar", bestFor: "Podcasters, streamers & YouTubers repurposing long videos", pros: ["AI Virality Score finds top hooks automatically", "Auto face-tracking for 9:16 vertical video", "One-click animated captions and AI B-roll"], cons: ["Best on dialogue-heavy content", "Free tier includes watermark"], alternatives: ["Submagic", "CapCut AI"] },
+  { id: "submagic", name: "Submagic", tagline: "Hormozi-style dynamic captions, zoom cuts & AI B-roll for short-form video", category: "Captions & Editing", pricingType: "Paid", priceLabel: "From $14/mo", priceValue: 14, rating: 4.8, popularity: 91, featured: false, badge: "Trending", accent: "#F59E0B", initials: "SM", affiliateUrl: "https://www.submagic.co/?ref=creatorairadar", bestFor: "TikTokers, Instagram Reels creators & short-form agencies", pros: ["Instant viral caption templates", "Auto emojis, SFX, and B-roll transitions", "Supports 48+ languages"], cons: ["Focused on videos under 5 minutes", "No permanent free plan"], alternatives: ["OpusClip", "CapCut AI"] },
+  { id: "invideo-ai", name: "InVideo AI", tagline: "Generate full YouTube videos from a single text prompt — script, voice & clips", category: "Video Generation", pricingType: "Freemium", priceLabel: "Free / from $25/mo", priceValue: 25, rating: 4.7, popularity: 92, featured: false, badge: "Faceless Pick", accent: "#3B82F6", initials: "IV", affiliateUrl: "https://invideo.io/?ref=creatorairadar", bestFor: "Faceless YouTube automation channels & rapid explainers", pros: ["Full video from one prompt", "Edit video via simple text commands", "Huge licensed stock library included"], cons: ["Free exports have watermarks", "Generative clip minutes are capped"], alternatives: ["Runway", "Kling AI"] },
+  { id: "descript", name: "Descript", tagline: "Edit video and podcasts like a Google Doc, plus Studio Sound", category: "Captions & Editing", pricingType: "Freemium", priceLabel: "Free / from $16/mo", priceValue: 16, rating: 4.8, popularity: 89, featured: false, badge: "Podcaster Pick", accent: "#06B6D4", initials: "DS", affiliateUrl: "https://www.descript.com/?ref=creatorairadar", bestFor: "Podcasters, educators & solo YouTubers", pros: ["One-click filler word & silence removal", "Studio Sound fixes cheap mic audio", "Eye Contact AI for scripts"], cons: ["Not built for heavy VFX", "Desktop app runs faster than web"], alternatives: ["CapCut AI", "Submagic"] },
+  { id: "vidiq", name: "vidIQ", tagline: "AI YouTube coach for viral titles, keyword scores, thumbnails & daily ideas", category: "YouTube Growth", pricingType: "Freemium", priceLabel: "Free / from $16.50/mo", priceValue: 16.5, rating: 4.7, popularity: 93, featured: false, badge: "Must-Have SEO", accent: "#2563EB", initials: "VQ", affiliateUrl: "https://vidiq.com/?ref=creatorairadar", bestFor: "Growing YouTube channels chasing higher CTR & search traffic", pros: ["Daily personalized video ideas", "Real-time competitor outlier tracker", "AI title & thumbnail generator"], cons: ["Best features need Boost tier", "YouTube-only focus"], alternatives: ["TubeBuddy"] },
+  { id: "runway", name: "Runway", tagline: "Cinematic text-to-video & image-to-video generation with camera control", category: "Video Generation", pricingType: "Freemium", priceLabel: "Free / from $12/mo", priceValue: 12, rating: 4.8, popularity: 94, featured: false, badge: "Cinematic AI", accent: "#EC4899", initials: "RW", affiliateUrl: "https://runwayml.com/?ref=creatorairadar", bestFor: "Filmmakers, music video creators & AI storytellers", pros: ["Top motion consistency & camera control", "Motion Brush animates still images", "Built-in green screen & inpainting"], cons: ["Credits deplete quickly on heavy tests", "Long scenes need stitching"], alternatives: ["Kling AI", "InVideo AI"] },
+  { id: "kling-ai", name: "Kling AI", tagline: "High-motion photorealistic AI video generator with lip-sync and long shots", category: "Video Generation", pricingType: "Freemium", priceLabel: "Free / from $10/mo", priceValue: 10, rating: 4.7, popularity: 90, featured: false, badge: "Rising Fast", accent: "#14B8A6", initials: "KL", affiliateUrl: "https://klingai.com/?ref=creatorairadar", bestFor: "AI short-film creators & viral visual hooks", pros: ["Fluid human movement & physics", "Generous daily free credits", "5s and 10s high-res clips"], cons: ["Free queue can be slow at peak hours", "UI less polished than Runway"], alternatives: ["Runway", "InVideo AI"] },
+  { id: "synthesia", name: "Synthesia", tagline: "Enterprise-grade AI video avatars for training, tutorials & product demos", category: "AI Avatars", pricingType: "Freemium", priceLabel: "Free / from $18/mo", priceValue: 18, rating: 4.6, popularity: 85, featured: false, badge: "B2B Leader", accent: "#4F46E5", initials: "SY", affiliateUrl: "https://www.synthesia.io/?ref=creatorairadar", bestFor: "SaaS tutorials, corporate training & course decks", pros: ["230+ avatars & 140+ languages", "Turn PowerPoint decks into videos", "Enterprise-ready compliance"], cons: ["More corporate feel than HeyGen", "Custom avatars cost extra"], alternatives: ["HeyGen", "InVideo AI"] },
+  { id: "murf-ai", name: "Murf AI", tagline: "Studio voiceover workspace with pitch, pause & timing sync for slides/video", category: "Voice & Dubbing", pricingType: "Freemium", priceLabel: "Free / from $19/mo", priceValue: 19, rating: 4.5, popularity: 82, featured: false, badge: "Studio Control", accent: "#A855F7", initials: "MF", affiliateUrl: "https://murf.ai/?ref=creatorairadar", bestFor: "Explainer videos & Canva/Google Slides narration", pros: ["Precise pitch & pause controls", "Canva & Google Slides integrations", "24-month recurring partner window"], cons: ["Less emotional range than ElevenLabs", "Free tier blocks downloads"], alternatives: ["ElevenLabs", "Descript"] },
+  { id: "capcut-ai", name: "CapCut AI", tagline: "All-in-one fast video editor with auto-captions, AI scripts & viral templates", category: "Captions & Editing", pricingType: "Freemium", priceLabel: "Free / from $9.99/mo", priceValue: 9.99, rating: 4.7, popularity: 95, featured: false, badge: "All-in-One", accent: "#38BDF8", initials: "CC", affiliateUrl: "https://www.capcut.com/?ref=creatorairadar", bestFor: "Fast TikTok, Reels & YouTube editing on mobile/desktop", pros: ["Blazing fast cross-device workflow", "Trending audio, cutouts & auto-captions", "Affordable Pro plan"], cons: ["More features now require Pro", "Less ideal for multi-cam films"], alternatives: ["Submagic", "Descript"] }
+];
+
+export const COMPARISONS = [
+  { id: "voice", tabLabel: "ElevenLabs vs Murf AI", title: "Best AI Voiceover Tool: ElevenLabs vs Murf AI", subtitle: "Where your money goes furthest for YouTube & podcasts.", left: { name: "ElevenLabs", winner: true, price: "From $5/mo (Free tier)", bestFor: "YouTube, Faceless Channels & Dubbing", standout: "Unmatched human emotion, cloning & 29-language dubbing", ctaText: "Try ElevenLabs Free", url: "https://elevenlabs.io/?ref=creatorairadar" }, right: { name: "Murf AI", winner: false, price: "From $19/mo", bestFor: "Corporate Slides & E-Learning", standout: "Canva/Slides sync and granular pitch controls", ctaText: "Try Murf AI", url: "https://murf.ai/?ref=creatorairadar" }, verdict: "Pick ElevenLabs for 90% of creator workflows — more human and starts at $5/mo." },
+  { id: "avatar", tabLabel: "HeyGen vs Synthesia", title: "Best AI Avatar Platform: HeyGen vs Synthesia", subtitle: "Comparing realism, lip-sync dubbing, and pricing.", left: { name: "HeyGen", winner: true, price: "From $29/mo (Free tier)", bestFor: "YouTubers, UGC Ads & Reels", standout: "Best facial realism & lip-synced video translation", ctaText: "Try HeyGen Free", url: "https://www.heygen.com/?ref=creatorairadar" }, right: { name: "Synthesia", winner: false, price: "From $18/mo (Free tier)", bestFor: "Enterprise Training & SaaS Docs", standout: "230+ stock avatars & PowerPoint import", ctaText: "Try Synthesia Free", url: "https://www.synthesia.io/?ref=creatorairadar" }, verdict: "HeyGen wins for social media and personal brands; Synthesia wins for corporate training." },
+  { id: "shorts", tabLabel: "OpusClip vs Submagic", title: "Best Shorts & Reels AI: OpusClip vs Submagic", subtitle: "Repurposing long videos vs polishing native short clips.", left: { name: "OpusClip", winner: true, price: "From $15/mo (Free tier)", bestFor: "Turning 30–60 min videos into 10+ Shorts", standout: "AI Virality Score finds the best hooks automatically", ctaText: "Try OpusClip Free", url: "https://www.opus.pro/?ref=creatorairadar" }, right: { name: "Submagic", winner: false, price: "From $14/mo", bestFor: "Polishing 30–90s Reels/TikToks", standout: "Best viral captions, auto-zooms & punchy B-roll", ctaText: "Try Submagic", url: "https://www.submagic.co/?ref=creatorairadar" }, verdict: "Use OpusClip for long-to-short repurposing; use Submagic for maximum-retention captions." }
+];
