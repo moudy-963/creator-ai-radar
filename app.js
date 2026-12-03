@@ -414,20 +414,43 @@ sponsorForm.addEventListener("submit", (e) => {
   sponsorFeedback.classList.remove("hidden");
   sponsorForm.reset();
 });
+const FORMSPREE_ENDPOINT = "https://formspree.io/f/xdeznkwz";
 
-newsletterForm.addEventListener("submit", (e) => {
+async function sendToFormspree(payload) {
+  const res = await fetch(FORMSPREE_ENDPOINT, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Accept: "application/json" },
+    body: JSON.stringify(payload)
+  });
+  return res.ok;
+}
+
+sponsorForm.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const inputs = sponsorForm.querySelectorAll("input, select");
+  try {
+    await sendToFormspree({
+      formType: "Sponsor / Tool Submission",
+      toolName: inputs[0]?.value || "",
+      websiteUrl: inputs[1]?.value || "",
+      contactEmail: inputs[2]?.value || "",
+      tier: inputs[3]?.value || ""
+    });
+  } catch {}
+  sponsorFeedback.textContent = "Request received! We'll review your tool and email you within 24 hours.";
+  sponsorFeedback.classList.remove("hidden");
+  sponsorForm.reset();
+});
+
+newsletterForm.addEventListener("submit", async (e) => {
   e.preventDefault();
   const email = newsletterEmail.value.trim();
   if (!email) return;
+  try {
+    await sendToFormspree({ formType: "Weekly Digest Signup", email });
+  } catch {}
   newsletterFeedback.textContent = `You're in! Watch ${email} every Tuesday for the top 3 AI creator tools.`;
   newsletterFeedback.classList.add("success");
   newsletterEmail.value = "";
 });
 
-// Init
-document.getElementById("currentYear").textContent = new Date().getFullYear();
-renderFeatured();
-renderCategoryPills();
-renderDirectory();
-renderComparisons();
-loadAndRenderNews();
