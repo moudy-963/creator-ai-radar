@@ -453,4 +453,10 @@ newsletterForm.addEventListener("submit", async (e) => {
   newsletterFeedback.classList.add("success");
   newsletterEmail.value = "";
 });
-
+// Init
+document.getElementById("currentYear").textContent = new Date().getFullYear();
+renderFeatured();
+renderCategoryPills();
+renderDirectory();
+renderComparisons();
+loadAndRenderNews();
