@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free AI Creator Stack Builder &amp; YouTube RPM Calculator (2026) — CreatorAIRadar</title>
+  <meta name="description" content="Calculate your exact monthly AI creator tool budget and estimated YouTube / Shorts revenue. Get a personalized AI video, voice, and caption stack in 10 seconds." />
+  <link rel="canonical" href="https://creatorairadar.com/ai-stack-calculator.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .calc-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 24px; align-items: start; }
+    .calc-panel { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); padding: 26px; }
+    .calc-label { display: block; font-size: 0.85rem; font-weight: 700; color: var(--text-secondary); margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.05em; }
+    .choice-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 22px; }
+    .choice-btn { background: rgba(255,255,255,0.04); border: 1px solid var(--border-subtle); color: var(--text-secondary); padding: 12px; border-radius: 12px; font-size: 0.88rem; font-weight: 600; cursor: pointer; text-align: left; transition: all 0.18s; }
+    .choice-btn.active { background: rgba(99,102,241,0.18); border-color: var(--accent-indigo); color: #fff; box-shadow: 0 0 20px -6px rgba(99,102,241,0.6); }
+    .range-wrap { margin-bottom: 22px; }
+    .range-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+    .range-val { font-family: var(--font-mono); font-weight: 700; color: #22d3ee; font-size: 1rem; }
+    input[type="range"] { width: 100%; accent-color: #6366f1; cursor: pointer; }
+    .kpi-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 22px; }
+    .kpi-box { background: rgba(6,8,15,0.75); border: 1px solid var(--border-subtle); border-radius: 12px; padding: 14px; text-align: center; }
+    .kpi-box span { display: block; font-size: 0.74rem; color: var(--text-muted); margin-bottom: 4px; }
+    .kpi-box strong { font-size: 1.25rem; font-family: var(--font-mono); }
+    .kpi-green { color: #34d399; }
+    .kpi-cyan { color: #22d3ee; }
+    .stack-list { display: flex; flex-direction: column; gap: 12px; }
+    .stack-item { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 16px; border-radius: 12px; background: rgba(255,255,255,0.03); border: 1px solid var(--border-subtle); flex-wrap: wrap; }
+    .stack-item h4 { margin: 0 0 2px; font-size: 1rem; }
+    .stack-item p { margin: 0; font-size: 0.82rem; color: var(--text-secondary); }
+    @media (max-width: 820px) { .calc-grid, .kpi-row { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="/" class="brand"><span class="brand-name">CreatorAI<span class="brand-accent">Radar</span></span></a>
+      <nav class="nav-links">
+        <a href="/#directory">All Tools</a>
+        <a href="/elevenlabs-vs-murf.html">ElevenLabs vs Murf</a>
+        <a href="/opusclip-vs-submagic.html">OpusClip vs Submagic</a>
+      </nav>
+      <a href="/" class="btn btn-secondary btn-sm">&larr; Back to Radar</a>
+    </div>
+  </header>
+  <main class="section">
+    <div class="container">
+      <div style="text-align:center; max-width: 760px; margin: 0 auto 38px;">
+        <span class="section-kicker">FREE INTERACTIVE TOOL</span>
+        <h1 class="hero-title" style="font-size: clamp(1.9rem, 4vw, 3rem);">AI Creator Stack &amp; <span class="text-gradient">YouTube ROI</span> Calculator</h1>
+        <p class="hero-subtitle" style="margin-bottom:0;">Select your channel type and monthly views to get the exact lowest-cost AI stack and estimated monthly ad revenue.</p>
+      </div>
+      <div class="calc-grid">
+        <div class="calc-panel">
+          <span class="calc-label">1. What Are You Building?</span>
+          <div class="choice-grid" id="goalChoices">
+            <button class="choice-btn active" data-goal="faceless" type="button">Faceless YouTube Channel</button>
+            <button class="choice-btn" data-goal="shorts" type="button">Viral Shorts / TikTok / Reels</button>
+            <button class="choice-btn" data-goal="podcast" type="button">Podcast &rarr; Clips Machine</button>
+            <button class="choice-btn" data-goal="dubbing" type="button">Global Dubbed Channels</button>
+          </div>
+          <span class="calc-label">2. Content Niche (Affects RPM)</span>
+          <select id="nicheSelect" class="select-input" style="width:100%; margin-bottom:22px; padding:11px 14px;">
+            <option value="4.5">AI, Tech &amp; Software (~$4.50 RPM)</option>
+            <option value="8.0">Finance &amp; Business (~$8.00 RPM)</option>
+            <option value="2.5">Motivation, History &amp; Facts (~$2.50 RPM)</option>
+            <option value="1.5">Gaming &amp; Entertainment (~$1.50 RPM)</option>
+          </select>
+          <div class="range-wrap">
+            <div class="range-head">
+              <span class="calc-label" style="margin:0;">3. Target Monthly Long-Form Views</span>
+              <span class="range-val" id="viewsLabel">100,000 views</span>
+            </div>
+            <input type="range" id="viewsSlider" min="10000" max="1000000" step="10000" value="100000" />
+          </div>
+          <p style="font-size:0.8rem; color:var(--text-muted); margin:0;">*Estimates are based on average US/Tier-1 English YouTube RPM. Actual revenue varies by watch time and geography.</p>
+        </div>
+        <div class="calc-panel">
+          <span class="calc-label">Your Personalized 2026 Result</span>
+          <div class="kpi-row">
+            <div class="kpi-box"><span>Est. Monthly Revenue</span><strong class="kpi-green" id="kpiRev">$450</strong></div>
+            <div class="kpi-box"><span>AI Stack Cost</span><strong class="kpi-cyan" id="kpiCost">$34/mo</strong></div>
+            <div class="kpi-box"><span>Est. Net Profit</span><strong id="kpiNet">$416</strong></div>
+          </div>
+          <span class="calc-label">Recommended AI Stack for You</span>
+          <div class="stack-list" id="stackList"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="footer"><div class="container footer-bottom"><p>&copy; 2026 <a href="/">CreatorAIRadar.com</a></p><p class="disclosure">Affiliate Disclosure: Links on this page may earn us a commission at no extra cost to you.</p></div></footer>
+  <script>
+    const STACKS = {
+      faceless: [
+        { name: "ElevenLabs", role: "Human-like voiceovers & 29-language dubbing", price: 5, url: "https://try.elevenlabs.io/392k1hoa8ah7" },
+        { name: "OpusClip", role: "Repurpose long videos into 10+ viral Shorts", price: 15, url: "https://opus.pro/?via=muhammedhu" },
+        { name: "Submagic", role: "Dynamic retention captions & auto B-roll", price: 14, url: "https://submagic.co/?via=muhammed-557e31" }
+      ],
+      shorts: [
+        { name: "Submagic", role: "Hormozi-style viral captions, SFX & B-roll", price: 14, url: "https://submagic.co/?via=muhammed-557e31" },
+        { name: "ElevenLabs", role: "Punchy studio narration for short hooks", price: 5, url: "https://try.elevenlabs.io/392k1hoa8ah7" },
+        { name: "OpusClip", role: "Auto-clip long footage into 9:16 vertical", price: 15, url: "https://opus.pro/?via=muhammedhu" }
+      ],
+      podcast: [
+        { name: "OpusClip", role: "AI Virality Score extracts top podcast hooks", price: 15, url: "https://opus.pro/?via=muhammedhu" },
+        { name: "Descript", role: "Studio Sound & 1-click filler word removal", price: 16, url: "https://www.descript.com/?ref=creatorairadar" },
+        { name: "Submagic", role: "Polish best clips for Instagram & TikTok", price: 14, url: "https://submagic.co/?via=muhammed-557e31" }
+      ],
+      dubbing: [
+        { name: "ElevenLabs", role: "29-language AI Video Dubbing with voice clone", price: 5, url: "https://try.elevenlabs.io/392k1hoa8ah7" },
+        { name: "HeyGen", role: "Lip-synced AI video translation & avatars", price: 29, url: "https://www.heygen.com/?ref=creatorairadar" },
+        { name: "Submagic", role: "48-language localized captions", price: 14, url: "https://submagic.co/?via=muhammed-557e31" }
+      ]
+    };
+    let currentGoal = "faceless";
+    const viewsSlider = document.getElementById("viewsSlider"), viewsLabel = document.getElementById("viewsLabel"), nicheSelect = document.getElementById("nicheSelect"), kpiRev = document.getElementById("kpiRev"), kpiCost = document.getElementById("kpiCost"), kpiNet = document.getElementById("kpiNet"), stackList = document.getElementById("stackList");
+    function update() {
+      const views = Number(viewsSlider.value), rpm = Number(nicheSelect.value), stack = STACKS[currentGoal], cost = stack.reduce((s, t) => s + t.price, 0), rev = Math.round((views / 1000) * rpm), net = rev - cost;
+      viewsLabel.textContent = views.toLocaleString("en-US") + " views";
+      kpiRev.textContent = "$" + rev.toLocaleString("en-US");
+      kpiCost.textContent = "$" + cost + "/mo";
+      kpiNet.textContent = (net >= 0 ? "$" : "-$") + Math.abs(net).toLocaleString("en-US");
+      kpiNet.style.color = net >= 0 ? "#34d399" : "#f87171";
+      stackList.innerHTML = stack.map((t) => `<div class="stack-item"><div><h4>${t.name} <span style="font-family:var(--font-mono);font-size:0.78rem;color:#94a3b8;">($${t.price}/mo)</span></h4><p>${t.role}</p></div><a class="btn btn-primary btn-sm" href="${t.url}" target="_blank" rel="noopener sponsored">Try Free &nearr;</a></div>`).join("");
+    }
+    document.getElementById("goalChoices").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-goal]"); if (!btn) return;
+      currentGoal = btn.dataset.goal;
+      document.querySelectorAll(".choice-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active"); update();
+    });
+    viewsSlider.addEventListener("input", update); nicheSelect.addEventListener("change", update); update();
+  </script>
+</body>
+</html>
